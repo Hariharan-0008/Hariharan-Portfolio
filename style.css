@@ -43,6 +43,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 .btn-primary{background:var(--text);color:#101112;border-color:var(--text)}
 .btn-primary:hover{background:var(--accent);border-color:var(--accent)}
 .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-resume{color:var(--accent);border-color:rgba(182,154,112,.45);background:rgba(182,154,112,.06)}
+.btn-resume:hover{border-color:var(--accent);background:var(--accent-soft)}
+.btn-resume:hover .ico{transform:translateY(2px)}
 .btn-sm{padding:11px 18px;font-size:13.5px;min-height:40px}
 
 /* ===== NAV ===== */
