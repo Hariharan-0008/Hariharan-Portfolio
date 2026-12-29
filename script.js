@@ -235,7 +235,7 @@
    ===================================================================== */
 (function () {
   'use strict';
-  if (!window.PointerEvent || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!window.PointerEvent || !window.matchMedia('(hover: hover) and (pointer: fine)').matches || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   var root = document.documentElement, nav = document.getElementById('nav');
   var CARD = '.proj,.fcard,.pcard,.chip,.fact,.qa,.cvisual,.portrait';
